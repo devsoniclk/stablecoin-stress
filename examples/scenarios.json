@@ -1,0 +1,5 @@
+[
+  {"name": "steady 5% over a week", "hours": 168, "total_fraction": 0.05},
+  {"name": "confidence shock 25% in 48h", "hours": 48, "total_fraction": 0.25, "shape": "front", "haircut_multiplier": 3},
+  {"name": "bank failure: 10% in first 6h", "hourly_fractions": [0.02, 0.02, 0.02, 0.02, 0.01, 0.01], "haircut_multiplier": 2}
+]

@@ -1,0 +1,11 @@
+{
+  "note": "ILLUSTRATIVE portfolio, not any real issuer. Replace with attested reserve data.",
+  "supply": 1000000000,
+  "assets": [
+    {"name": "bank deposits (same day)", "amount": 80000000, "settle_hours": 0},
+    {"name": "overnight reverse repo", "amount": 250000000, "settle_hours": 24, "haircut": 0.0},
+    {"name": "T-bills under 3 months", "amount": 550000000, "settle_hours": 24, "haircut": 0.002},
+    {"name": "T-notes", "amount": 100000000, "settle_hours": 48, "haircut": 0.01},
+    {"name": "other assets", "amount": 30000000, "settle_hours": 168, "haircut": 0.15}
+  ]
+}
